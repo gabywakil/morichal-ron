@@ -1,4 +1,4 @@
-# Morichal · Ron añejo (versión 2: el producto viaja)
+# Morichal · Ron añejo
 
 Landing de producto controlada por scroll para un ron añejo venezolano ficticio. Al bajar, el corcho se abre, el ron cae en cámara lenta sobre un hielo esférico y el trago queda servido con una cáscara de naranja. Si subes, todo se rebobina.
 
